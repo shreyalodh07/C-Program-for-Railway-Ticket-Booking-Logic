@@ -1,0 +1,11 @@
+#include <stdio.h>
+int main() {
+    int tickets;
+    float price;
+    printf("Enter number of tickets: ");
+    scanf("%d", &tickets);
+    price = tickets * 150;
+    printf("Total Ticket Price = Rs. %.2f", price);
+
+    return 0;
+}
